@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Lab_Assessment2</string>
+    <string-array name="food_items">
+        <item>Chicken Palau</item>
+        <item>Lamb Palau</item>
+        <item>Pizza</item>
+        <item>Chow Mein</item>
+    </string-array>
+</resources>
